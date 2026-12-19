@@ -6,10 +6,35 @@
     { "id": "rightel", "name": "رایتل", "color": "#8E24AA" }
   ],
   "packages": [
-    { "id": "mci_30d_20gb", "operator": "mci", "sim": "prepaid", "title": "۲۰ گیگ ماهانه", "data_gb": 20, "days": 30, "price": 11, "night_gb": 0 },
-    { "id": "mci_7d_5gb", "operator": "mci", "sim": "prepaid", "title": "۵ گیگ هفتگی", "data_gb": 5, "days": 7, "price": 22, "night_gb": 0 },
-    { "id": "irancell_30d_30gb", "operator": "irancell", "sim": "prepaid", "title": "۳۰ گیگ ماهانه", "data_gb": 30, "days": 30, "price": 33, "night_gb": 0 },
-    { "id": "irancell_1d_1gb", "operator": "irancell", "sim": "prepaid", "title": "۱ گیگ روزانه", "data_gb": 1, "days": 1, "price": 8888, "night_gb": 0 },
-    { "id": "rightel_30d_40gb", "operator": "rightel", "sim": "prepaid", "title": "۴۰ گیگ ماهانه", "data_gb": 40, "days": 30, "price": 9999, "night_gb": 0 }
+    { "id": "mci_1d_1", "operator": "mci", "sim": "prepaid", "title": "۱ گیگ روزانه", "data_gb": 1, "days": 1, "price": 18678, "night_gb": 0 },
+    { "id": "mci_15d_2_5", "operator": "mci", "sim": "prepaid", "title": "۲٫۵ گیگ ۱۵ روزه", "data_gb": 2.5, "days": 15, "price": 42350, "night_gb": 0 },
+    { "id": "mci_15d_3_5", "operator": "mci", "sim": "prepaid", "title": "۳٫۵ گیگ ۱۵ روزه", "data_gb": 3.5, "days": 15, "price": 48202, "night_gb": 0 },
+    { "id": "mci_30d_1", "operator": "mci", "sim": "prepaid", "title": "۱ گیگ ماهانه", "data_gb": 1, "days": 30, "price": 30657, "night_gb": 0 },
+    { "id": "mci_30d_2", "operator": "mci", "sim": "prepaid", "title": "۲ گیگ ماهانه", "data_gb": 2, "days": 30, "price": 40898, "night_gb": 0 },
+    { "id": "mci_30d_3", "operator": "mci", "sim": "prepaid", "title": "۳ گیگ ماهانه", "data_gb": 3, "days": 30, "price": 55495, "night_gb": 0 },
+    { "id": "mci_30d_4", "operator": "mci", "sim": "prepaid", "title": "۴ گیگ ماهانه", "data_gb": 4, "days": 30, "price": 62216, "night_gb": 0 },
+    { "id": "mci_30d_5", "operator": "mci", "sim": "prepaid", "title": "۵ گیگ ماهانه", "data_gb": 5, "days": 30, "price": 68926, "night_gb": 0 },
+    { "id": "mci_30d_6", "operator": "mci", "sim": "prepaid", "title": "۶ گیگ ماهانه", "data_gb": 6, "days": 30, "price": 80674, "night_gb": 0 },
+    { "id": "mci_30d_50", "operator": "mci", "sim": "prepaid", "title": "۵۰ گیگ ماهانه", "data_gb": 50, "days": 30, "price": 590590, "night_gb": 0 },
+    { "id": "mci_90d_60", "operator": "mci", "sim": "prepaid", "title": "۶۰ گیگ سه‌ماهه", "data_gb": 60, "days": 90, "price": 709170, "night_gb": 0 },
+
+    { "id": "irancell_30d_1", "operator": "irancell", "sim": "prepaid", "title": "۱ گیگ ماهانه", "data_gb": 1, "days": 30, "price": 30657, "night_gb": 0 },
+    { "id": "irancell_30d_50", "operator": "irancell", "sim": "prepaid", "title": "۵۰ گیگ ماهانه", "data_gb": 50, "days": 30, "price": 590590, "night_gb": 0 },
+
+    { "id": "rightel_1d_0_3", "operator": "rightel", "sim": "prepaid", "title": "۳۰۰ مگ روزانه", "data_gb": 0.3, "days": 1, "price": 10670, "night_gb": 0 },
+    { "id": "rightel_1d_0_5", "operator": "rightel", "sim": "prepaid", "title": "۵۰۰ مگ روزانه", "data_gb": 0.5, "days": 1, "price": 13420, "night_gb": 0 },
+    { "id": "rightel_1d_1", "operator": "rightel", "sim": "prepaid", "title": "۱ گیگ روزانه", "data_gb": 1, "days": 1, "price": 18095, "night_gb": 0 },
+    { "id": "rightel_1d_3", "operator": "rightel", "sim": "prepaid", "title": "۳ گیگ روزانه", "data_gb": 3, "days": 1, "price": 27687, "night_gb": 0 },
+    { "id": "rightel_3d_0_5", "operator": "rightel", "sim": "prepaid", "title": "۵۰۰ مگ سه‌روزه", "data_gb": 0.5, "days": 3, "price": 15070, "night_gb": 0 },
+    { "id": "rightel_3d_1", "operator": "rightel", "sim": "prepaid", "title": "۱ گیگ سه‌روزه", "data_gb": 1, "days": 3, "price": 23760, "night_gb": 0 },
+    { "id": "rightel_3d_3", "operator": "rightel", "sim": "prepaid", "title": "۳ گیگ سه‌روزه", "data_gb": 3, "days": 3, "price": 34661, "night_gb": 0 },
+    { "id": "rightel_7d_0_5", "operator": "rightel", "sim": "prepaid", "title": "۵۰۰ مگ هفتگی", "data_gb": 0.5, "days": 7, "price": 20020, "night_gb": 0 },
+    { "id": "rightel_7d_1", "operator": "rightel", "sim": "prepaid", "title": "۱ گیگ هفتگی", "data_gb": 1, "days": 7, "price": 27610, "night_gb": 0 },
+    { "id": "rightel_7d_3", "operator": "rightel", "sim": "prepaid", "title": "۳ گیگ هفتگی", "data_gb": 3, "days": 7, "price": 40546, "night_gb": 0 },
+    { "id": "rightel_7d_6", "operator": "rightel", "sim": "prepaid", "title": "۶ گیگ هفتگی", "data_gb": 6, "days": 7, "price": 55154, "night_gb": 0 },
+    { "id": "rightel_30d_1", "operator": "rightel", "sim": "prepaid", "title": "۱ گیگ ماهانه", "data_gb": 1, "days": 30, "price": 28710, "night_gb": 0 },
+    { "id": "rightel_30d_7", "operator": "rightel", "sim": "prepaid", "title": "۷ گیگ ماهانه", "data_gb": 7, "days": 30, "price": 73220, "night_gb": 0 },
+    { "id": "rightel_30d_10", "operator": "rightel", "sim": "prepaid", "title": "۱۰ گیگ ماهانه", "data_gb": 10, "days": 30, "price": 107646, "night_gb": 0 },
+    { "id": "rightel_30d_50", "operator": "rightel", "sim": "prepaid", "title": "۵۰ گیگ ماهانه", "data_gb": 50, "days": 30, "price": 446600, "night_gb": 0 }
   ]
 }
