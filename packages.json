@@ -1,0 +1,15 @@
+{
+  "updated_at": "2026-12-19",
+  "operators": [
+    { "id": "mci", "name": "همراه اول", "color": "#1E88E5" },
+    { "id": "irancell", "name": "ایرانسل", "color": "#F9A825" },
+    { "id": "rightel", "name": "رایتل", "color": "#8E24AA" }
+  ],
+  "packages": [
+    { "id": "mci_30d_20gb", "operator": "mci", "sim": "prepaid", "title": "۲۰ گیگ ماهانه", "data_gb": 20, "days": 30, "price": 350000, "night_gb": 0 },
+    { "id": "mci_7d_5gb", "operator": "mci", "sim": "prepaid", "title": "۵ گیگ هفتگی", "data_gb": 5, "days": 7, "price": 120000, "night_gb": 0 },
+    { "id": "irancell_30d_30gb", "operator": "irancell", "sim": "prepaid", "title": "۳۰ گیگ ماهانه", "data_gb": 30, "days": 30, "price": 420000, "night_gb": 0 },
+    { "id": "irancell_1d_1gb", "operator": "irancell", "sim": "prepaid", "title": "۱ گیگ روزانه", "data_gb": 1, "days": 1, "price": 30000, "night_gb": 0 },
+    { "id": "rightel_30d_40gb", "operator": "rightel", "sim": "prepaid", "title": "۴۰ گیگ ماهانه", "data_gb": 40, "days": 30, "price": 480000, "night_gb": 0 }
+  ]
+}
